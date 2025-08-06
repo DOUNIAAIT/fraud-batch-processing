@@ -1,10 +1,11 @@
-package fraud_detector.batch;
+package com.fraudbatch.batch;
 
-import fraud_detector.model.Prediction;
-import fraud_detector.model.Transaction;
-import fraud_detector.service.PredictionService;
+import com.fraudbatch.model.Transaction;
+import com.fraudbatch.service.PredictionService;
 import org.springframework.batch.item.ItemProcessor;
+import org.springframework.stereotype.Component;
 
+@Component
 public class PredictionItemProcessor implements ItemProcessor<Transaction, Transaction> {
 
     private final PredictionService predictionService;
@@ -14,9 +15,9 @@ public class PredictionItemProcessor implements ItemProcessor<Transaction, Trans
     }
 
     @Override
-    public Transaction process(Transaction transaction){
-        Prediction prediction =predictionService.predict(transaction);// appel à ton API
-        transaction.setPrediction(prediction);
+    public Transaction process(Transaction transaction) {
+        // Call prediction logic and set the result
+        transaction.setPrediction(predictionService.predict(transaction));
         return transaction;
     }
 }

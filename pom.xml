@@ -8,11 +8,11 @@
         <version>3.5.4</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>fraud_detector</groupId>
-    <artifactId>batch</artifactId>
+    <groupId>com</groupId>
+    <artifactId>fraudbatch</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>batch</name>
-    <description>batch</description>
+    <name>fraud batch</name>
+    <description>fraud batch description</description>
     <url/>
     <licenses>
         <license/>

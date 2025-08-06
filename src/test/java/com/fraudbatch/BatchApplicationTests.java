@@ -1,4 +1,4 @@
-package fraud_detector;
+package com.fraudbatch;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package fraud_detector.model;
+package com.fraudbatch.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

@@ -1,15 +1,14 @@
-package fraud_detector.batch;
+package com.fraudbatch.batch;
 
-import fraud_detector.model.Transaction;
-import fraud_detector.repository.TransactionRepository;
+import com.fraudbatch.model.Transaction;
+import com.fraudbatch.repository.TransactionRepository;
 import org.springframework.batch.item.Chunk;
 import org.springframework.batch.item.ItemWriter;
+import org.springframework.stereotype.Component;
 
-import java.util.ArrayList;
-import java.util.List;
-
+@Component
 public class PredictionItemWriter implements ItemWriter<Transaction> {
-    // injecte le repository pour sauvegarder en BDD.
+
     private final TransactionRepository transactionRepository;
 
     public PredictionItemWriter(TransactionRepository transactionRepository) {
@@ -18,9 +17,8 @@ public class PredictionItemWriter implements ItemWriter<Transaction> {
 
     @Override
     public void write(Chunk<? extends Transaction> chunk) {
-        List<Transaction> transactions = new ArrayList<>(chunk.getItems());
-        transactionRepository.saveAll(transactions);
+        // Bulk save to the database
+        transactionRepository.saveAll(chunk.getItems());
     }
-
 }
 

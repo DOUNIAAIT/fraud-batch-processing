@@ -1,8 +1,8 @@
-package fraud_detector.service.Impl;
+package com.fraudbatch.service.Impl;
 
-import fraud_detector.model.Prediction;
-import fraud_detector.model.Transaction;
-import fraud_detector.service.PredictionService;
+import com.fraudbatch.model.Prediction;
+import com.fraudbatch.model.Transaction;
+import com.fraudbatch.service.PredictionService;
 import org.springframework.stereotype.Service;
 import java.util.Random;
 

@@ -1,7 +1,7 @@
-package fraud_detector.model;
+package com.fraudbatch.model;
 
-import fraud_detector.enumeration.Etat;
-import fraud_detector.enumeration.TypeCompte;
+import com.fraudbatch.enumeration.Etat;
+import com.fraudbatch.enumeration.TypeCompte;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

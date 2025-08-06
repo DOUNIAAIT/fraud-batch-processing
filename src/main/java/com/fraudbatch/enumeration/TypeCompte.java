@@ -1,4 +1,4 @@
-package fraud_detector.enumeration;
+package com.fraudbatch.enumeration;
 
 public enum TypeCompte {
     COURANT,A_VUE,CHEQUE,DEPOT
