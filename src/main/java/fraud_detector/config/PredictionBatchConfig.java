@@ -1,8 +1,11 @@
-package fraud_detector.spring.batch.spring.batch;
+package fraud_detector.config;
 
-import fraud_detector.spring.batch.spring.batch.model.Transaction;
-import fraud_detector.spring.batch.spring.batch.repository.TransactionRepository;
-import fraud_detector.spring.batch.spring.batch.service.PredictionService;
+import fraud_detector.batch.PredictionItemProcessor;
+import fraud_detector.batch.PredictionItemWriter;
+import fraud_detector.batch.TransactionItemReader;
+import fraud_detector.model.Transaction;
+import fraud_detector.repository.TransactionRepository;
+import fraud_detector.service.PredictionService;
 import org.springframework.batch.core.Job;
 import org.springframework.batch.core.Step;
 import org.springframework.batch.core.configuration.annotation.EnableBatchProcessing;

@@ -1,4 +1,4 @@
-package fraud_detector.spring.batch.spring.batch.model;
+package fraud_detector.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

@@ -1,7 +1,7 @@
-package fraud_detector.spring.batch.spring.batch;
+package fraud_detector.batch;
 
-import fraud_detector.spring.batch.spring.batch.model.Transaction;
-import fraud_detector.spring.batch.spring.batch.repository.TransactionRepository;
+import fraud_detector.model.Transaction;
+import fraud_detector.repository.TransactionRepository;
 import org.springframework.batch.item.ItemReader;
 
 import java.util.List;

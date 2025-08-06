@@ -1,7 +1,7 @@
-package fraud_detector.spring.batch.spring.batch.model;
+package fraud_detector.model;
 
-import fraud_detector.spring.batch.spring.batch.enumeration.Etat;
-import fraud_detector.spring.batch.spring.batch.enumeration.TypeCompte;
+import fraud_detector.enumeration.Etat;
+import fraud_detector.enumeration.TypeCompte;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

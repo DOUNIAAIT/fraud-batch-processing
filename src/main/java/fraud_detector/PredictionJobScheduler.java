@@ -1,4 +1,4 @@
-package fraud_detector.spring.batch.spring.batch;
+package fraud_detector;
 
 import org.springframework.batch.core.Job;
 import org.springframework.batch.core.JobParameters;
